@@ -1,0 +1,75 @@
+company,fiscal_year,statement,line_item,value_usd_millions,source_note
+Coca-Cola,2024,Income statement,Net revenue,47061,"Both 10-Ks, consolidated income statement"
+Coca-Cola,2025,Income statement,Net revenue,47941,"Both 10-Ks, consolidated income statement"
+PepsiCo,2024,Income statement,Net revenue,91854,"Both 10-Ks, consolidated income statement"
+PepsiCo,2025,Income statement,Net revenue,93925,"Both 10-Ks, consolidated income statement"
+Coca-Cola,2024,Income statement,Cost of goods sold,18324,Both 10-Ks
+Coca-Cola,2025,Income statement,Cost of goods sold,18397,Both 10-Ks
+PepsiCo,2024,Income statement,Cost of goods sold,41744,Both 10-Ks
+PepsiCo,2025,Income statement,Cost of goods sold,43066,Both 10-Ks
+Coca-Cola,2024,Income statement,Gross profit (as reported),28737,Both 10-Ks
+Coca-Cola,2025,Income statement,Gross profit (as reported),29544,Both 10-Ks
+PepsiCo,2024,Income statement,Gross profit (as reported),50110,Both 10-Ks
+PepsiCo,2025,Income statement,Gross profit (as reported),50859,Both 10-Ks
+Coca-Cola,2024,Income statement,Operating income,9992,"KO 2024 was reduced by large other operating charges (H1 2024: 2,943); PEP 2025 includes a 1,993 intangibles impairment"
+Coca-Cola,2025,Income statement,Operating income,13762,"KO 2024 was reduced by large other operating charges (H1 2024: 2,943); PEP 2025 includes a 1,993 intangibles impairment"
+PepsiCo,2024,Income statement,Operating income,12887,"KO 2024 was reduced by large other operating charges (H1 2024: 2,943); PEP 2025 includes a 1,993 intangibles impairment"
+PepsiCo,2025,Income statement,Operating income,11498,"KO 2024 was reduced by large other operating charges (H1 2024: 2,943); PEP 2025 includes a 1,993 intangibles impairment"
+Coca-Cola,2024,Income statement,Interest expense (gross),1656,"KO: 10-K. PEP 2025: 10-K; PEP 2024: XBRL data site, consistent with reported net interest 919 = 1,606 - 687"
+Coca-Cola,2025,Income statement,Interest expense (gross),1654,"KO: 10-K. PEP 2025: 10-K; PEP 2024: XBRL data site, consistent with reported net interest 919 = 1,606 - 687"
+PepsiCo,2024,Income statement,Interest expense (gross),1606,"KO: 10-K. PEP 2025: 10-K; PEP 2024: XBRL data site, consistent with reported net interest 919 = 1,606 - 687"
+PepsiCo,2025,Income statement,Interest expense (gross),1840,"KO: 10-K. PEP 2025: 10-K; PEP 2024: XBRL data site, consistent with reported net interest 919 = 1,606 - 687"
+Coca-Cola,2024,Income statement,Net income attributable to the parent company,10631,Both 10-Ks
+Coca-Cola,2025,Income statement,Net income attributable to the parent company,13107,Both 10-Ks
+PepsiCo,2024,Income statement,Net income attributable to the parent company,9578,Both 10-Ks
+PepsiCo,2025,Income statement,Net income attributable to the parent company,8240,Both 10-Ks
+PepsiCo,2024,Income statement,Memo: impairment of intangible assets,33,PepsiCo only (Q4 2025 earnings release); not captured for Coca-Cola
+PepsiCo,2025,Income statement,Memo: impairment of intangible assets,1993,PepsiCo only (Q4 2025 earnings release); not captured for Coca-Cola
+Coca-Cola,2024,Balance sheet,Cash and cash equivalents,10828,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Cash and cash equivalents,10270,Both 10-Ks
+PepsiCo,2024,Balance sheet,Cash and cash equivalents,8505,Both 10-Ks
+PepsiCo,2025,Balance sheet,Cash and cash equivalents,9159,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Short-term investments,2020,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Short-term investments,3602,Both 10-Ks
+PepsiCo,2024,Balance sheet,Short-term investments,761,Both 10-Ks
+PepsiCo,2025,Balance sheet,Short-term investments,371,Both 10-Ks
+Coca-Cola,2024,Balance sheet,"Trade / notes receivable, net",3569,Both 10-Ks
+Coca-Cola,2025,Balance sheet,"Trade / notes receivable, net",3038,Both 10-Ks
+PepsiCo,2024,Balance sheet,"Trade / notes receivable, net",10333,Both 10-Ks
+PepsiCo,2025,Balance sheet,"Trade / notes receivable, net",11506,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Inventories,4728,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Inventories,4425,Both 10-Ks
+PepsiCo,2024,Balance sheet,Inventories,5306,Both 10-Ks
+PepsiCo,2025,Balance sheet,Inventories,5845,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Memo: assets held for sale (inside current assets),131,Coca-Cola balance sheet; PepsiCo reports none
+Coca-Cola,2025,Balance sheet,Memo: assets held for sale (inside current assets),5342,Coca-Cola balance sheet; PepsiCo reports none
+PepsiCo,2024,Balance sheet,Memo: assets held for sale (inside current assets),0,Coca-Cola balance sheet; PepsiCo reports none
+PepsiCo,2025,Balance sheet,Memo: assets held for sale (inside current assets),0,Coca-Cola balance sheet; PepsiCo reports none
+Coca-Cola,2024,Balance sheet,Total current assets,25997,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Total current assets,31044,Both 10-Ks
+PepsiCo,2024,Balance sheet,Total current assets,25826,Both 10-Ks
+PepsiCo,2025,Balance sheet,Total current assets,27949,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Total assets,100549,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Total assets,104816,Both 10-Ks
+PepsiCo,2024,Balance sheet,Total assets,99467,Both 10-Ks
+PepsiCo,2025,Balance sheet,Total assets,107399,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Total current liabilities,25249,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Total current liabilities,21281,Both 10-Ks
+PepsiCo,2024,Balance sheet,Total current liabilities,31536,Both 10-Ks
+PepsiCo,2025,Balance sheet,Total current liabilities,32764,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Total liabilities,74177,"KO = total assets - total equity (derived); PEP reported: 81,296 and 86,852"
+Coca-Cola,2025,Balance sheet,Total liabilities,70541,"KO = total assets - total equity (derived); PEP reported: 81,296 and 86,852"
+PepsiCo,2024,Balance sheet,Total liabilities,81296,"KO = total assets - total equity (derived); PEP reported: 81,296 and 86,852"
+PepsiCo,2025,Balance sheet,Total liabilities,86852,"KO = total assets - total equity (derived); PEP reported: 81,296 and 86,852"
+Coca-Cola,2024,Balance sheet,Equity attributable to the parent company,24856,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Equity attributable to the parent company,32169,Both 10-Ks
+PepsiCo,2024,Balance sheet,Equity attributable to the parent company,18041,Both 10-Ks
+PepsiCo,2025,Balance sheet,Equity attributable to the parent company,20406,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Non-controlling interests,1516,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Non-controlling interests,2106,Both 10-Ks
+PepsiCo,2024,Balance sheet,Non-controlling interests,130,Both 10-Ks
+PepsiCo,2025,Balance sheet,Non-controlling interests,141,Both 10-Ks
+Coca-Cola,2024,Balance sheet,Total equity,26372,Both 10-Ks
+Coca-Cola,2025,Balance sheet,Total equity,34275,Both 10-Ks
+PepsiCo,2024,Balance sheet,Total equity,18171,Both 10-Ks
+PepsiCo,2025,Balance sheet,Total equity,20547,Both 10-Ks
